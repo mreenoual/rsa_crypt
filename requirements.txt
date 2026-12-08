@@ -1,0 +1,10 @@
+numpy
+scikit-learn
+matplotlib
+joblib
+scipy
+torch
+qrisp
+fpylll
+mpmath
+h5py
